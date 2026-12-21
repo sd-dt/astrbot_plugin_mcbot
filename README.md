@@ -55,4 +55,4 @@ MCBOT_CONTROLLER_KEY=<与 controller.js 的 CTRL_KEY 一致（也接受 CTRL_KEY
 
 ## License
 
-MIT
+MIT-NC (MIT + No Claude)
